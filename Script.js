@@ -114,3 +114,9 @@ function typeEffect() {
 }
 
 window.addEventListener("DOMContentLoaded", typeEffect);
+// Portfolio visitor analytics
+fetch("/.netlify/functions/track", {
+  method: "POST"
+}).catch(error => {
+  console.error("Analytics request failed:", error);
+});
