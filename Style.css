@@ -1062,3 +1062,56 @@ body:not(.dark-mode) h2 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Privacy Notice */
+.privacy-notice {
+    margin: 30px auto;
+    padding: 18px 22px;
+    max-width: 1000px;
+    border-radius: 12px;
+
+    background: rgba(128, 128, 128, 0.07);
+    border: 1px solid rgba(128, 128, 128, 0.18);
+
+    transition: background 0.3s ease;
+}
+
+.privacy-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.privacy-icon {
+    font-size: 25px;
+    color: #3b82f6;
+    margin-top: 5px;
+}
+
+.privacy-content h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: inherit;
+}
+
+.privacy-content p {
+    margin: 5px 0;
+    line-height: 1.7;
+    color: inherit;
+}
+
+.privacy-note {
+    opacity: 0.7;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .privacy-notice {
+        margin: 20px 12px;
+        padding: 15px;
+    }
+
+    .privacy-content {
+        gap: 11px;
+    }
+}
